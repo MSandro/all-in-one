@@ -2,6 +2,23 @@ apiVersion: v1
 entries:
   nextcloud-aio-helm-chart:
   - apiVersion: v2
+    created: "2026-12-18T19:00:30.68655196Z"
+    description: A generated Helm Chart for Nextcloud AIO from Skippbox Kompose
+    digest: caebeab79dcd016bf7b259ca3c85ac8fe56d86eec23c0bf2837cdff87e299b80
+    home: https://github.com/nextcloud/all-in-one/tree/main/nextcloud-aio-helm-chart
+    keywords:
+    - latest
+    - nextcloud
+    - helm-chart
+    - open-source
+    - cloud
+    name: nextcloud-aio-helm-chart
+    sources:
+    - https://github.com/nextcloud/all-in-one/tree/main/nextcloud-aio-helm-chart
+    urls:
+    - https://github.com/MSandro/all-in-one/releases/download/helm-chart-15.3.2/nextcloud-aio-helm-chart-15.3.2.tgz
+    version: 15.3.2
+  - apiVersion: v2
     created: "2026-12-17T22:00:25.008860773Z"
     description: A generated Helm Chart for Nextcloud AIO from Skippbox Kompose
     digest: c80f3681b4ebbc623ca4ef540088396d34ef6132b65f6ffc41caaf369d955298
@@ -2142,4 +2159,4 @@ entries:
     urls:
     - https://github.com/nextcloud/all-in-one/releases/download/helm-chart-4.7.0/nextcloud-aio-helm-chart-4.7.0.tgz
     version: 4.7.0
-generated: "2026-12-17T22:00:25.009764123Z"
+generated: "2026-12-18T19:00:30.686918037Z"
